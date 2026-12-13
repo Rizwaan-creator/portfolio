@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rizwaan I — Portfolio</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=DM+Mono:wght@400;500&family=EB+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<title>Rizwaan I — Hardware Testing Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #f7f5f0;
+    --bg: #f4f7f9;
     --surface: #ffffff;
-    --surface2: #f0ede6;
-    --accent: #b8860b;
+    --surface2: #eaf0f3;
+    --accent: #0b7a75;
     --accent2: #2a7fa8;
-    --accentlight: #fdf3d8;
-    --text: #1a1814;
-    --muted: #6b6558;
-    --border: rgba(184,134,11,0.18);
+    --accentlight: #e2f4f2;
+    --text: #0f1f2e;
+    --muted: #526372;
+    --border: rgba(11,122,117,0.18);
     --bordergray: rgba(0,0,0,0.08);
   }
 
@@ -25,8 +25,8 @@
   body {
     background: var(--bg);
     color: var(--text);
-    font-family: 'DM Sans', sans-serif;
-    font-weight: 300;
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-weight: 400;
     overflow-x: hidden;
     line-height: 1.7;
   }
@@ -43,12 +43,12 @@
   }
   .nav-links { display: flex; gap: 4px; list-style: none; }
   .nav-links a {
-    font-family: 'DM Mono', monospace;
+    font-family: 'IBM Plex Sans', sans-serif;
     font-size: 0.72rem;
     text-decoration: none;
     color: var(--muted);
     letter-spacing: 0.1em;
-    text-transform: uppercase;
+    
     padding: 7px 15px;
     border-radius: 100px;
     border: 1px solid transparent;
@@ -76,7 +76,7 @@
   }
   .hero-bg-circle.c1 {
     width: 600px; height: 600px;
-    background: radial-gradient(circle, rgba(184,134,11,0.08) 0%, transparent 70%);
+    background: radial-gradient(circle, rgba(11,122,117,0.08) 0%, transparent 70%);
     top: -120px; right: -180px;
     animation: pulse 9s ease-in-out infinite;
   }
@@ -95,10 +95,10 @@
 
   .hero-tag {
     display: inline-block;
-    font-family: 'DM Mono', monospace;
+    font-family: 'IBM Plex Sans', sans-serif;
     font-size: 0.7rem;
     letter-spacing: 0.18em;
-    text-transform: uppercase;
+    
     color: var(--accent);
     border: 1px solid var(--accent);
     background: var(--accentlight);
@@ -109,7 +109,7 @@
   }
 
   .hero-name {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Manrope', sans-serif;
     font-size: clamp(3rem, 7vw, 5.8rem);
     font-weight: 900;
     line-height: 1.0;
@@ -124,7 +124,7 @@
     margin-top: 22px;
     font-size: 1.05rem;
     color: var(--muted);
-    font-weight: 300;
+    font-weight: 400;
     max-width: 560px;
     line-height: 1.8;
     animation: fadeUp 0.7s ease 0.2s both;
@@ -152,7 +152,7 @@
     color: var(--accent);
     background: var(--accentlight);
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(184,134,11,0.12);
+    box-shadow: 0 4px 12px rgba(11,122,117,0.12);
   }
   .contact-chip svg { width:15px; height:15px; flex-shrink:0; }
 
@@ -160,10 +160,10 @@
     display: flex; align-items: center; gap: 12px;
     margin-top: 52px;
     color: var(--muted);
-    font-family: 'DM Mono', monospace;
+    font-family: 'IBM Plex Sans', sans-serif;
     font-size: 0.68rem;
     letter-spacing: 0.12em;
-    text-transform: uppercase;
+    
     animation: fadeUp 0.7s ease 0.4s both;
   }
   .scroll-line {
@@ -180,15 +180,15 @@
   /* ---- SECTION COMMON ---- */
   section { padding: 96px 60px; }
   .section-label {
-    font-family: 'DM Mono', monospace;
+    font-family: 'IBM Plex Sans', sans-serif;
     font-size: 0.68rem;
     letter-spacing: 0.22em;
-    text-transform: uppercase;
+    
     color: var(--accent);
     margin-bottom: 10px;
   }
   .section-title {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Manrope', sans-serif;
     font-size: clamp(1.9rem, 3.5vw, 2.8rem);
     font-weight: 700;
     letter-spacing: -0.8px;
@@ -209,10 +209,10 @@
     border-radius:16px; padding:26px 22px;
     transition:border-color 0.3s,transform 0.3s,box-shadow 0.3s;
   }
-  .stat-box:hover { border-color:var(--accent); transform:translateY(-4px); box-shadow:0 8px 24px rgba(184,134,11,0.1); }
-  .stat-num { font-family:'Playfair Display',serif; font-size:2rem; font-weight:900; color:var(--accent); }
-  .stat-label { font-size:0.78rem; color:var(--muted); margin-top:4px; font-family:'DM Mono',monospace; letter-spacing:0.04em; }
-  .formal-num { font-family: 'EB Garamond', Georgia, 'Times New Roman', serif !important; font-weight: 600; letter-spacing: 0.02em; }
+  .stat-box:hover { border-color:var(--accent); transform:translateY(-4px); box-shadow:0 8px 24px rgba(11,122,117,0.1); }
+  .stat-num { font-family:'Manrope',sans-serif; font-size:2rem; font-weight:900; color:var(--accent); }
+  .stat-label { font-size:0.78rem; color:var(--muted); margin-top:4px; font-family:'IBM Plex Sans',sans-serif; letter-spacing:0.04em; }
+  .formal-num { font-family: 'Manrope', sans-serif !important; font-weight: 600; letter-spacing: 0.02em; }
 
   /* ---- SKILLS ---- */
   #skills { background: var(--bg); }
@@ -228,12 +228,12 @@
     background:linear-gradient(to right,var(--accent),transparent);
     opacity:0; transition:opacity 0.3s;
   }
-  .skill-card:hover { border-color:rgba(184,134,11,0.35); transform:translateY(-5px); box-shadow:0 10px 30px rgba(184,134,11,0.1); }
+  .skill-card:hover { border-color:rgba(11,122,117,0.35); transform:translateY(-5px); box-shadow:0 10px 30px rgba(11,122,117,0.1); }
   .skill-card:hover::before { opacity:1; }
   .skill-card-icon { width:42px; height:42px; background:var(--accentlight); border-radius:12px; display:flex; align-items:center; justify-content:center; margin-bottom:18px; font-size:1.2rem; }
   .skill-card h3 { font-size:0.95rem; font-weight:500; color:var(--text); margin-bottom:12px; }
   .skill-tags { display:flex; flex-wrap:wrap; gap:7px; }
-  .tag { font-family:'DM Mono',monospace; font-size:0.68rem; padding:4px 11px; background:var(--surface2); border:1px solid var(--bordergray); border-radius:6px; color:var(--muted); }
+  .tag { font-family:'IBM Plex Sans',sans-serif; font-size:0.68rem; padding:4px 11px; background:var(--surface2); border:1px solid var(--bordergray); border-radius:6px; color:var(--muted); }
 
   /* ---- PROJECTS ---- */
   #projects { background: var(--surface); }
@@ -244,57 +244,57 @@
     display:grid; grid-template-columns:1fr auto; gap:24px; align-items:start;
     transition:all 0.3s; box-shadow:0 1px 4px rgba(0,0,0,0.04);
   }
-  .project-card:hover { border-color:rgba(184,134,11,0.35); transform:translateX(6px); box-shadow:0 6px 24px rgba(184,134,11,0.09); }
+  .project-card:hover { border-color:rgba(11,122,117,0.35); transform:translateX(6px); box-shadow:0 6px 24px rgba(11,122,117,0.09); }
   .project-date {
-    font-family:'DM Mono',monospace; font-size:0.7rem; color:var(--accent);
+    font-family:'IBM Plex Sans',sans-serif; font-size:0.7rem; color:var(--accent);
     letter-spacing:0.08em; white-space:nowrap;
     background:var(--accentlight); padding:4px 14px;
     border-radius:100px; border:1px solid var(--border); height:fit-content;
   }
-  .project-card h3 { font-family:'Playfair Display',serif; font-size:1.25rem; font-weight:700; color:var(--text); margin-bottom:10px; }
+  .project-card h3 { font-family:'Manrope',sans-serif; font-size:1.25rem; font-weight:700; color:var(--text); margin-bottom:10px; }
   .project-card p { color:var(--muted); font-size:0.9rem; line-height:1.85; margin-bottom:14px; }
   .tech-stack { display:flex; flex-wrap:wrap; gap:7px; margin-top:10px; }
-  .tech-tag { font-family:'DM Mono',monospace; font-size:0.68rem; padding:4px 11px; background:rgba(42,127,168,0.07); border:1px solid rgba(42,127,168,0.18); border-radius:6px; color:var(--accent2); }
+  .tech-tag { font-family:'IBM Plex Sans',sans-serif; font-size:0.68rem; padding:4px 11px; background:rgba(42,127,168,0.07); border:1px solid rgba(42,127,168,0.18); border-radius:6px; color:var(--accent2); }
 
   /* ---- EXPERIENCE ---- */
   #experience { background: var(--bg); }
   .timeline { position:relative; padding-left:28px; }
   .timeline::before { content:''; position:absolute; left:0; top:8px; bottom:8px; width:1px; background:linear-gradient(to bottom,var(--accent),transparent); }
   .timeline-item { position:relative; margin-bottom:36px; }
-  .timeline-item::before { content:''; position:absolute; left:-34px; top:6px; width:12px; height:12px; border-radius:50%; background:var(--accent); box-shadow:0 0 10px rgba(184,134,11,0.4); }
+  .timeline-item::before { content:''; position:absolute; left:-34px; top:6px; width:12px; height:12px; border-radius:50%; background:var(--accent); box-shadow:0 0 10px rgba(11,122,117,0.4); }
   .timeline-header { display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:6px; }
   .timeline-company { font-size:1rem; font-weight:500; color:var(--text); }
-  .timeline-date { font-family:'DM Mono',monospace; font-size:0.7rem; color:var(--accent); background:var(--accentlight); padding:3px 12px; border-radius:100px; border:1px solid var(--border); }
+  .timeline-date { font-family:'IBM Plex Sans',sans-serif; font-size:0.7rem; color:var(--accent); background:var(--accentlight); padding:3px 12px; border-radius:100px; border:1px solid var(--border); }
   .timeline-role { font-size:0.88rem; color:var(--muted); }
 
   /* ---- CERTIFICATIONS ---- */
   #certs { background: var(--surface); }
   .certs-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:18px; }
   .cert-card { background:var(--bg); border:1px solid var(--bordergray); border-radius:14px; padding:24px; display:flex; align-items:flex-start; gap:16px; transition:all 0.3s; box-shadow:0 1px 4px rgba(0,0,0,0.04); }
-  .cert-card:hover { border-color:var(--accent); transform:translateY(-4px); box-shadow:0 8px 24px rgba(184,134,11,0.1); }
+  .cert-card:hover { border-color:var(--accent); transform:translateY(-4px); box-shadow:0 8px 24px rgba(11,122,117,0.1); }
   .cert-icon { width:38px; height:38px; flex-shrink:0; background:var(--accentlight); border-radius:10px; display:flex; align-items:center; justify-content:center; font-size:1.05rem; }
   .cert-text h4 { font-size:0.88rem; font-weight:500; color:var(--text); line-height:1.45; }
-  .cert-text span { font-family:'DM Mono',monospace; font-size:0.68rem; color:var(--muted); margin-top:5px; display:block; }
+  .cert-text span { font-family:'IBM Plex Sans',sans-serif; font-size:0.68rem; color:var(--muted); margin-top:5px; display:block; }
 
   /* ---- EDUCATION ---- */
   #education { background: var(--bg); }
   .edu-cards { display:flex; flex-direction:column; gap:16px; }
   .edu-card { background:var(--surface); border:1px solid var(--bordergray); border-radius:16px; padding:28px 32px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px; transition:all 0.3s; box-shadow:0 1px 4px rgba(0,0,0,0.04); }
-  .edu-card:hover { border-color:var(--accent); box-shadow:0 6px 20px rgba(184,134,11,0.09); }
+  .edu-card:hover { border-color:var(--accent); box-shadow:0 6px 20px rgba(11,122,117,0.09); }
   .edu-left h3 { font-size:0.97rem; font-weight:500; color:var(--text); }
   .edu-left p { font-size:0.83rem; color:var(--muted); margin-top:3px; }
   .edu-right { text-align:right; }
-  .edu-right .score { font-family:'Playfair Display',serif; font-size:1.5rem; font-weight:700; color:var(--accent); }
-  .edu-right .year { font-family:'DM Mono',monospace; font-size:0.68rem; color:var(--muted); display:block; margin-top:3px; }
+  .edu-right .score { font-family:'Manrope',sans-serif; font-size:1.5rem; font-weight:700; color:var(--accent); }
+  .edu-right .year { font-family:'IBM Plex Sans',sans-serif; font-size:0.68rem; color:var(--muted); display:block; margin-top:3px; }
 
   /* ---- FOOTER ---- */
   footer { background:var(--text); padding:60px; text-align:center; }
-  .footer-name { font-family:'Playfair Display',serif; font-size:2.2rem; font-weight:900; color:var(--accent); margin-bottom:6px; }
+  .footer-name { font-family:'Manrope',sans-serif; font-size:2.2rem; font-weight:900; color:var(--accent); margin-bottom:6px; }
   .footer-sub { color:rgba(255,255,255,0.45); font-size:0.88rem; margin-bottom:30px; }
   .footer-links { display:flex; justify-content:center; flex-wrap:wrap; gap:18px; margin-bottom:36px; }
   .footer-link { display:flex; align-items:center; gap:8px; text-decoration:none; color:rgba(255,255,255,0.55); font-size:0.85rem; transition:color 0.3s; }
   .footer-link:hover { color:var(--accent); }
-  .footer-copy { font-family:'DM Mono',monospace; font-size:0.65rem; color:rgba(255,255,255,0.2); letter-spacing:0.12em; }
+  .footer-copy { font-family:'IBM Plex Sans',sans-serif; font-size:0.65rem; color:rgba(255,255,255,0.2); letter-spacing:0.12em; }
 
   /* ---- RESPONSIVE ---- */
   @media (max-width:768px) {
@@ -308,6 +308,28 @@
     .edu-right { text-align:left; }
     .hero-name { white-space:normal; font-size:clamp(2.6rem,9vw,3.8rem); }
   }
+
+  nav a{font-size:.85rem!important;letter-spacing:0!important}
+  #hero{background-color:#0f1f2e;background-image:linear-gradient(rgba(94,234,212,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(94,234,212,.07) 1px,transparent 1px);background-size:40px 40px;min-height:92vh}
+  .hero-content{max-width:860px}
+  .hero-name{color:#fff;letter-spacing:-.03em}
+  .hero-role{margin-top:18px;font:700 clamp(1.35rem,3vw,2rem)/1.3 'Manrope',sans-serif;color:#5eead4}
+  .hero-subtitle{color:#b9c8d4;margin-top:8px}
+  .contact-chip{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);color:#eef5f8}
+  .contact-chip:hover{background:rgba(94,234,212,.14);border-color:#5eead4;color:#5eead4}
+  .trace{display:block;width:100%;max-width:640px;height:56px;margin-top:44px}
+  .trace path{fill:none;stroke:#5eead4;stroke-width:2;stroke-dasharray:1400;animation:draw 2.6s ease-out both}
+  @keyframes draw{from{stroke-dashoffset:1400}to{stroke-dashoffset:0}}
+  .sub-head{font:700 1.05rem 'Manrope',sans-serif;color:var(--muted);margin:12px 0 0}
+  .exp-card{background:var(--surface);border:1px solid var(--bordergray);border-left:4px solid var(--accent);border-radius:14px;padding:30px}
+  .exp-card ul{margin:16px 0 0 18px;color:var(--muted);font-size:.93rem}
+  .exp-card li{margin-bottom:8px}
+  .oracle-skills{margin-top:28px;font-size:.82rem;color:var(--muted)}
+  .oracle-skills h3{font-size:.85rem;color:var(--text);margin-bottom:8px}
+  #experience .section-title.second{margin-top:64px}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  @media(max-width:768px){.contact-chip{overflow-wrap:anywhere}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
@@ -316,9 +338,9 @@
 <nav>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#projects">Projects</a></li>
-    <li><a href="#experience">Experience</a></li>
     <li><a href="#certs">Certifications</a></li>
     <li><a href="#education">Education</a></li>
   </ul>
@@ -326,12 +348,12 @@
 
 <!-- HERO -->
 <section id="hero">
-  <div class="hero-bg-circle c1"></div>
-  <div class="hero-bg-circle c2"></div>
+  
   <div class="hero-content">
-    <div class="hero-tag">Open to Opportunities · 2026</div>
+    
     <h1 class="hero-name">Rizwaan I</h1>
-    <p class="hero-subtitle">Oracle Fusion HCM &nbsp;·&nbsp; OIC &nbsp;·&nbsp; Embedded Systems &amp; IoT<br>ECE Graduate @ Knowledge Institute of Technology, Salem</p>
+    <p class="hero-role">Hardware Testing Engineer</p>
+    <p class="hero-subtitle">Testing &amp; Validation at Rax Tech International · Embedded Systems &amp; IoT<br>ECE Graduate, Knowledge Institute of Technology, Salem</p>
     <div class="hero-contacts">
       <a href="tel:+919790527646" class="contact-chip">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.22 1.18 2 2 0 012.2 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.72 6.72l1.06-1.06a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
@@ -341,7 +363,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
         rizwaanrizwaan957@gmail.com
       </a>
-      <a href="https://linkedin.com" target="_blank" class="contact-chip">
+      <a href="https://www.linkedin.com/in/rizwaan-i-3a0314258/" rel="noopener" target="_blank" class="contact-chip">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
         LinkedIn
       </a>
@@ -350,10 +372,7 @@
         Erode, Tamil Nadu
       </span>
     </div>
-    <div class="hero-scroll">
-      <div class="scroll-line"></div>
-      Scroll to explore
-    </div>
+    <svg class="trace" viewBox="0 0 640 56" preserveAspectRatio="none" aria-hidden="true"><path d="M0 44H60V12H110V44H160V12H210V44H290L305 28L320 50L335 6L350 44H420V12H450V44H480V12H510V44H640"/></svg>
   </div>
 </section>
 
@@ -363,77 +382,32 @@
 <section id="about">
   <div class="about-grid">
     <div class="about-text">
-      <div class="section-label">// 01 — About</div>
+      
       <h2 class="section-title" style="margin-bottom:28px;">Who I Am</h2>
-      <p>I'm <strong>Rizwaan I</strong>, a B.E. Electronics &amp; Communication Engineering graduate from Knowledge Institute of Technology, Salem, with a strong passion for enterprise HR technology and embedded systems.</p>
-      <p>I've built hands-on expertise in <strong>Oracle Fusion HCM</strong> — configuring enterprise structures, managing full employee lifecycles, and setting up absence and performance management modules. I'm also deeply interested in <strong>OIC integrations</strong>, IoT sensor systems, and real-time embedded applications.</p>
-      <p>Beyond enterprise tech, I enjoy exploring how hardware and software converge — from designing <strong>PCB circuits</strong> to building microcontroller-based automation systems that solve real-world challenges.</p>
-      <p>I'm currently working as an <strong>Oracle Siebel CRM Executive</strong>, maintaining customer records, processing GST-compliant billing, and coordinating with internal teams — hands-on experience with enterprise applications that I'm building toward a full-time role in Oracle Fusion technical consulting.</p>
+      <p>I'm <strong>Rizwaan I</strong>, a B.E. Electronics &amp; Communication Engineering graduate from Knowledge Institute of Technology, Salem, with a strong passion for hardware testing and embedded systems. I currently work as a <strong>Hardware Testing Engineer</strong> at Rax Tech International, Chennai.</p>
+      <p>I enjoy exploring how hardware and software converge — from designing <strong>PCB circuits</strong> to building microcontroller-based automation systems that solve real-world challenges.</p>
+      <p>I also have hands-on knowledge of <strong>Oracle Fusion HCM</strong>, including enterprise structures, employee lifecycle, absence and performance management, and OIC integration concepts.</p>
     </div>
     <div class="about-stats">
-      <div class="stat-box"><div class="stat-num formal-num">8.105</div><div class="stat-label">Current CGPA</div></div>
-      <div class="stat-box"><div class="stat-num formal-num">4+</div><div class="stat-label">Projects Built</div></div>
+      <div class="stat-box"><div class="stat-num formal-num">8.205</div><div class="stat-label">College CGPA</div></div>
+      <div class="stat-box"><div class="stat-num formal-num">4</div><div class="stat-label">Projects Built</div></div>
       <div class="stat-box"><div class="stat-num formal-num">3</div><div class="stat-label">Internships</div></div>
-      <div class="stat-box"><div class="stat-num formal-num">5+</div><div class="stat-label">Certifications</div></div>
+      <div class="stat-box"><div class="stat-num formal-num">6</div><div class="stat-label">Certifications</div></div>
     </div>
   </div>
 </section>
 
 <div class="section-divider"></div>
 
-<!-- SKILLS -->
-<section id="skills">
-  <div class="section-label">// 02 — Skills</div>
-  <h2 class="section-title">Technical Expertise</h2>
-  <div class="skills-grid">
-    <div class="skill-card"><div class="skill-card-icon">☁️</div><h3>Oracle Fusion HCM</h3><div class="skill-tags"><span class="tag">Legal Entities</span><span class="tag">Business Units</span><span class="tag">Departments</span><span class="tag">Jobs &amp; Positions</span><span class="tag">Core HR</span><span class="tag">Employee Lifecycle</span></div></div>
-    <div class="skill-card"><div class="skill-card-icon">🔁</div><h3>Oracle Integration Cloud (OIC)</h3><div class="skill-tags"><span class="tag">Connections</span><span class="tag">Adapters</span><span class="tag">Lookups</span><span class="tag">Data Mappings</span><span class="tag">Inbound/Outbound</span><span class="tag">File-Based Transfer</span></div></div>
-    <div class="skill-card"><div class="skill-card-icon">👥</div><h3>HCM Processes</h3><div class="skill-tags"><span class="tag">Absence Management</span><span class="tag">Performance Mgmt</span><span class="tag">Approval Workflows</span><span class="tag">HCM Reporting</span><span class="tag">Data Consistency</span></div></div>
-    <div class="skill-card"><div class="skill-card-icon">📊</div><h3>Reporting Tools</h3><div class="skill-tags"><span class="tag">BI Publisher (BIP)</span><span class="tag">OTBI</span><span class="tag">FBDI</span><span class="tag">REST/SOAP APIs</span></div></div>
-    <div class="skill-card"><div class="skill-card-icon">⚙️</div><h3>Hardware &amp; Embedded</h3><div class="skill-tags"><span class="tag">Arduino</span><span class="tag">ESP32</span><span class="tag">LDR Sensor</span><span class="tag">IR Sensor</span><span class="tag">Servo Motor</span><span class="tag">PCB Design</span></div></div>
-    <div class="skill-card"><div class="skill-card-icon">💻</div><h3>Programming &amp; Database</h3><div class="skill-tags"><span class="tag">C</span><span class="tag">Core Java</span><span class="tag">SQL</span><span class="tag">PL/SQL</span><span class="tag">Embedded C</span><span class="tag">HTML</span><span class="tag">CSS</span></div></div>
-    <div class="skill-card"><div class="skill-card-icon">🌟</div><h3>Soft Skills</h3><div class="skill-tags"><span class="tag">Teamwork</span><span class="tag">Time Management</span><span class="tag">Adaptability</span><span class="tag">Continuous Learning</span></div></div>
-  </div>
-</section>
-
-<div class="section-divider"></div>
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="section-label">// 03 — Projects</div>
-  <h2 class="section-title">What I've Built</h2>
-  <div class="projects-list">
-    <div class="project-card">
-      <div><h3>Absence Management Compliance Tracker</h3><p>Configured a complete Oracle Fusion HCM solution covering Core HR, Absence Management, and enterprise structure setup. Built end-to-end HR workflows, employee data management pipelines, and integration concepts using OIC including inbound/outbound data flows and real-time integration scenarios.</p><div class="tech-stack"><span class="tech-tag">Oracle Fusion HCM</span><span class="tech-tag">OIC</span><span class="tech-tag">Core HR</span><span class="tech-tag">Absence Management</span><span class="tech-tag">HCM Reporting</span></div></div>
-      <div class="project-date">Feb 2026</div>
-    </div>
-    <div class="project-card">
-      <div><h3>Smart Crop Yield Prediction &amp; Irrigation System</h3><p>Developed an IoT-based intelligent system using ESP32 microcontroller with multiple soil sensors to monitor moisture, NPK levels, pH, temperature, and humidity in real time. The system enables data-driven irrigation and yield prediction for smarter agriculture.</p><div class="tech-stack"><span class="tech-tag">ESP32</span><span class="tech-tag">IoT</span><span class="tech-tag">Soil Sensors</span><span class="tech-tag">NPK Sensor</span><span class="tech-tag">Real-Time Monitoring</span></div></div>
-      <div class="project-date">Apr 2026</div>
-    </div>
-    <div class="project-card">
-      <div><h3>Single Axis Solar Tracker</h3><p>Designed and implemented an intelligent solar tracking system that continuously aligns solar panels with the sun's position throughout the day. Achieved significantly improved energy capture compared to traditional static installations by dynamically optimizing sunlight exposure.</p><div class="tech-stack"><span class="tech-tag">Microcontroller</span><span class="tech-tag">LDR Sensor</span><span class="tech-tag">Servo Motor</span><span class="tech-tag">Embedded C</span></div></div>
-      <div class="project-date">Jan 2025</div>
-    </div>
-    <div class="project-card">
-      <div><h3>Digital Object Counter</h3><p>Built an automated digital counting system for production lines, event entry management, and inventory tracking. Uses IR sensor interruption detection to deliver accurate real-time object counts with LCD readout for instant feedback.</p><div class="tech-stack"><span class="tech-tag">Microcontroller</span><span class="tech-tag">IR Sensor</span><span class="tech-tag">LCD Display</span><span class="tech-tag">DC Motor</span><span class="tech-tag">Embedded C</span></div></div>
-      <div class="project-date">Mar 2024</div>
-    </div>
-  </div>
-</section>
-
-<div class="section-divider"></div>
-
-<!-- EXPERIENCE -->
 <section id="experience">
-  <div class="section-label">// 04 — Experience</div>
-  <h2 class="section-title">Professional Experience &amp; Internships</h2>
+  <h2 class="section-title">Professional Experience</h2>
+  <div class="exp-card">
+    <div class="timeline-header"><span class="timeline-company">Hardware Testing Engineer, Testing &amp; Validation Team</span><span class="timeline-date">September 2026 – Present</span></div>
+    <p class="timeline-role">Rax Tech International, Chennai</p>
+    <ul><li>Execute hardware test cases and validation procedures to verify functionality and performance against specifications.</li><li>Perform functional, electrical and device-level testing on boards and modules, validating power, signal and communication behaviour.</li><li>Measure and analyse signals with oscilloscopes, multimeters and power supplies to isolate board and component-level faults.</li><li>Flash and update firmware using QFlash and MPLAB IPE, and verify correct boot-up and operation after programming.</li><li>Set up serial communication through a USB-to-TTL interface and capture debug logs with QCOM and CoolWatcher.</li><li>Check network connectivity and device response using ping, telnet and other basic commands.</li><li>Provide hardware support, both remotely and on site, to customers facing difficulties with their devices.</li><li>Debug failures, identify root causes and coordinate with design teams for timely resolution.</li><li>Log and re-verify defects with clear reproduction steps and test evidence to support regression testing.</li><li>Maintain test reports and documentation for traceability across test cycles.</li><li>Work with design and development teams to improve test coverage, product quality and reliability.</li></ul>
+  </div>
+  <h2 class="section-title second">Internships</h2>
   <div class="timeline">
-    <div class="timeline-item">
-      <div class="timeline-header"><span class="timeline-company">Oracle Siebel CRM Executive, Erode</span><span class="timeline-date">June 2026 – Present</span></div>
-      <p class="timeline-role">Maintaining customer records in the company's CRM, processing billing and generating GST-compliant invoices, handling account closure and reconciliation in Excel, and coordinating with internal teams to resolve billing queries.</p>
-    </div>
-    <div style="margin:36px 0 14px; font-family:'DM Mono',monospace; font-size:0.68rem; color:var(--muted); letter-spacing:0.14em; text-transform:uppercase;">Internships</div>
     <div class="timeline-item">
       <div class="timeline-header"><span class="timeline-company">Durga Tech, Erode</span><span class="timeline-date">August 2024</span></div>
       <p class="timeline-role">Completed a two-week internship focused on the working principles of various types of electronic sensors and their practical applications.</p>
@@ -451,9 +425,53 @@
 
 <div class="section-divider"></div>
 
+<!-- SKILLS -->
+<section id="skills">
+  
+  <h2 class="section-title">Technical Expertise</h2>
+  <div class="skills-grid">
+    <div class="skill-card"><div class="skill-card-icon">🧪</div><h3>Testing &amp; Validation</h3><div class="skill-tags"><span class="tag">Hardware Testing</span><span class="tag">Functional Testing</span><span class="tag">Test Case Execution</span><span class="tag">Regression Testing</span><span class="tag">Failure Analysis</span><span class="tag">Defect Reporting</span></div></div>
+    <div class="skill-card"><div class="skill-card-icon">📟</div><h3>Test Equipment</h3><div class="skill-tags"><span class="tag">Oscilloscope</span><span class="tag">Digital Multimeter</span><span class="tag">Power Supply</span><span class="tag">Voltage Analyzer</span><span class="tag">USB-to-TTL</span></div></div>
+    <div class="skill-card"><div class="skill-card-icon">⚙️</div><h3>Electronics &amp; Embedded</h3><div class="skill-tags"><span class="tag">Microcontrollers</span><span class="tag">Arduino</span><span class="tag">ESP32</span><span class="tag">Sensor Interfacing</span><span class="tag">Schematic Reading</span><span class="tag">PCB Design</span><span class="tag">UART</span><span class="tag">I2C</span><span class="tag">SPI</span></div></div>
+    <div class="skill-card"><div class="skill-card-icon">💻</div><h3>Programming</h3><div class="skill-tags"><span class="tag">Embedded C</span><span class="tag">C</span><span class="tag">Python</span><span class="tag">Core Java</span><span class="tag">SQL</span><span class="tag">HTML</span></div></div>
+    <div class="skill-card"><div class="skill-card-icon">🛠️</div><h3>Software &amp; Networking</h3><div class="skill-tags"><span class="tag">MPLAB IPE</span><span class="tag">Arduino IDE</span><span class="tag">QCOM</span><span class="tag">QFlash</span><span class="tag">CoolWatcher</span><span class="tag">Ping</span><span class="tag">Telnet</span></div></div>
+    <div class="skill-card"><div class="skill-card-icon">🌟</div><h3>Soft Skills</h3><div class="skill-tags"><span class="tag">Teamwork</span><span class="tag">Time Management</span><span class="tag">Adaptability</span><span class="tag">Continuous Learning</span></div></div>
+  </div>
+  <div class="oracle-skills"><h3>Oracle (additional knowledge)</h3><p>Fusion HCM · Core HR · Absence &amp; Performance Management · OIC · BI Publisher · OTBI · FBDI · REST/SOAP</p></div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- PROJECTS -->
+<section id="projects">
+  
+  <h2 class="section-title">What I've Built</h2>
+  <div class="projects-list">
+    <div class="project-card">
+      <div><h3>Smart Crop Yield Prediction &amp; Irrigation System</h3><p>Developed an IoT-based intelligent system using ESP32 microcontroller with multiple soil sensors to monitor moisture, NPK levels, pH, temperature, and humidity in real time. The system enables data-driven irrigation and yield prediction for smarter agriculture, with readings shown on a web dashboard.</p><div class="tech-stack"><span class="tech-tag">ESP32</span><span class="tech-tag">IoT</span><span class="tech-tag">Soil Sensors</span><span class="tech-tag">NPK Sensor</span><span class="tech-tag">Real-Time Monitoring</span><span class="tech-tag">Embedded C</span><span class="tech-tag">Web Dashboard</span></div></div>
+      <div class="project-date">Apr 2026</div>
+    </div>
+    <div class="project-card">
+      <div><h3>Single Axis Solar Tracker</h3><p>Designed and implemented an intelligent solar tracking system that continuously aligns solar panels with the sun's position throughout the day. Achieved significantly improved energy capture compared to traditional static installations by dynamically optimizing sunlight exposure.</p><div class="tech-stack"><span class="tech-tag">Microcontroller</span><span class="tech-tag">LDR Sensor</span><span class="tech-tag">Servo Motor</span><span class="tech-tag">Embedded C</span></div></div>
+      <div class="project-date">Jan 2025</div>
+    </div>
+    <div class="project-card">
+      <div><h3>Digital Object Counter</h3><p>Built an automated digital counting system for production lines, event entry management, and inventory tracking. Uses IR sensor interruption detection to deliver accurate real-time object counts with LCD readout for instant feedback.</p><div class="tech-stack"><span class="tech-tag">Microcontroller</span><span class="tech-tag">IR Sensor</span><span class="tech-tag">LCD Display</span><span class="tech-tag">DC Motor</span><span class="tech-tag">Embedded C</span></div></div>
+      <div class="project-date">Mar 2024</div>
+    </div>
+    <h3 class="sub-head">Oracle project</h3>
+    <div class="project-card">
+      <div><h3>Absence Management Compliance Tracker</h3><p>Configured a complete Oracle Fusion HCM solution covering Core HR, Absence Management, and enterprise structure setup. Built end-to-end HR workflows, employee data management pipelines, and integration concepts using OIC including inbound/outbound data flows and real-time integration scenarios.</p><div class="tech-stack"><span class="tech-tag">Oracle Fusion HCM</span><span class="tech-tag">OIC</span><span class="tech-tag">Core HR</span><span class="tech-tag">Absence Management</span><span class="tech-tag">HCM Reporting</span></div></div>
+      <div class="project-date">Feb 2026</div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
 <!-- CERTIFICATIONS -->
 <section id="certs">
-  <div class="section-label">// 05 — Certifications</div>
+  
   <h2 class="section-title">Credentials &amp; Achievements</h2>
   <div class="certs-grid">
     <div class="cert-card"><div class="cert-icon">🏅</div><div class="cert-text"><h4>Oracle Fusion Cloud Applications — HCM Process Essentials</h4><span>Oracle · February 2026</span></div></div>
@@ -469,10 +487,10 @@
 
 <!-- EDUCATION -->
 <section id="education">
-  <div class="section-label">// 06 — Education</div>
+  
   <h2 class="section-title">Academic Background</h2>
   <div class="edu-cards">
-    <div class="edu-card"><div class="edu-left"><h3>Knowledge Institute of Technology, Salem</h3><p>B.E — Electronics and Communication Engineering</p></div><div class="edu-right"><div class="score formal-num">8.105</div><span class="year">2022 – 2026 · CGPA</span></div></div>
+    <div class="edu-card"><div class="edu-left"><h3>Knowledge Institute of Technology, Salem</h3><p>B.E — Electronics and Communication Engineering</p></div><div class="edu-right"><div class="score formal-num">8.205</div><span class="year">2022 – 2026 · CGPA</span></div></div>
     <div class="edu-card"><div class="edu-left"><h3>Govt Boys Higher Secondary School, Erode</h3><p>HSC — Higher Secondary Certificate</p></div><div class="edu-right"><div class="score formal-num">74.33%</div><span class="year">2022</span></div></div>
     <div class="edu-card"><div class="edu-left"><h3>Sri Vasavi Matric High School, Erode</h3><p>SSLC — Secondary School Leaving Certificate</p></div><div class="edu-right"><div class="score formal-num">72.80%</div><span class="year">2020</span></div></div>
   </div>
@@ -481,11 +499,11 @@
 <!-- FOOTER -->
 <footer>
   <div class="footer-name">Rizwaan I</div>
-  <p class="footer-sub">Oracle Fusion HCM · OIC · IoT &amp; Embedded Systems</p>
+  <p class="footer-sub">Hardware Testing Engineer · Embedded Systems &amp; IoT</p>
   <div class="footer-links">
     <a href="tel:+919790527646" class="footer-link"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.22 1.18 2 2 0 012.2 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.72 6.72l1.06-1.06a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>+91 97905 27646</a>
     <a href="mailto:rizwaanrizwaan957@gmail.com" class="footer-link"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>rizwaanrizwaan957@gmail.com</a>
-    <a href="https://linkedin.com" target="_blank" class="footer-link"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</a>
+    <a href="https://www.linkedin.com/in/rizwaan-i-3a0314258/" rel="noopener" target="_blank" class="footer-link"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</a>
   </div>
   <p class="footer-copy">© 2026 · RIZWAAN I · ALL RIGHTS RESERVED</p>
 </footer>
